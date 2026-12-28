@@ -4,11 +4,19 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
+def _normalize_database_uri(database_uri: str) -> str:
+    if database_uri.startswith("postgres://"):
+        return database_uri.replace("postgres://", "postgresql+psycopg://", 1)
+    if database_uri.startswith("postgresql://"):
+        return database_uri.replace("postgresql://", "postgresql+psycopg://", 1)
+    return database_uri
+
+
 class BaseConfig:
     SECRET_KEY = os.getenv("SECRET_KEY", "development-only-key")
-    SQLALCHEMY_DATABASE_URI = os.getenv("DATABASE_URL", "sqlite:///vidhisara.db")
-    if SQLALCHEMY_DATABASE_URI.startswith("postgres://"):
-        SQLALCHEMY_DATABASE_URI = SQLALCHEMY_DATABASE_URI.replace("postgres://", "postgresql://", 1)
+    SQLALCHEMY_DATABASE_URI = _normalize_database_uri(
+        os.getenv("DATABASE_URL", "sqlite:///vidhisara.db")
+    )
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     WTF_CSRF_ENABLED = True
     SESSION_COOKIE_HTTPONLY = True
