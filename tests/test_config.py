@@ -1,6 +1,6 @@
 import pytest
 
-from app.config import _normalize_database_uri
+from app.config import ProductionConfig, _normalize_database_uri
 
 
 @pytest.mark.parametrize(
@@ -14,3 +14,8 @@ from app.config import _normalize_database_uri
 )
 def test_normalize_database_uri_for_deployment(database_uri, expected_uri):
     assert _normalize_database_uri(database_uri) == expected_uri
+
+
+def test_production_csp_allows_bootstrap_icon_assets():
+    assert "cdn.jsdelivr.net" in ProductionConfig.CSP["style-src"]
+    assert "cdn.jsdelivr.net" in ProductionConfig.CSP["font-src"]

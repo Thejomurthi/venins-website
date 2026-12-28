@@ -42,8 +42,8 @@ class BaseConfig:
     TALISMAN_ENABLED = os.getenv("TALISMAN_ENABLED", "true").lower() == "true"
     CSP = {
         "default-src": "'self'",
-        "style-src": ["'self'", "'unsafe-inline'", "fonts.googleapis.com"],
-        "font-src": ["'self'", "fonts.gstatic.com"],
+        "style-src": ["'self'", "'unsafe-inline'", "fonts.googleapis.com", "cdn.jsdelivr.net"],
+        "font-src": ["'self'", "fonts.gstatic.com", "cdn.jsdelivr.net"],
         "script-src": ["'self'", "'unsafe-inline'"],
         "img-src": ["'self'", "data:", "https:"],
     }
