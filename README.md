@@ -30,6 +30,14 @@ flask create-admin --email admin@example.com --name Administrator
 flask seed
 ```
 
+## Render preview deployment
+
+The repository includes a `render.yaml` Blueprint for a Free web service and Free Postgres database in Singapore. In Render, choose **New → Blueprint**, connect `Thejomurthi/venins-website`, and sync the Blueprint. When prompted, enter a Brevo API key and a sender email address that is registered and verified in Brevo. Keep these values in Render's environment settings; do not commit them.
+
+The app initializes database migrations and idempotent seed content when it starts. Contact, quote, and career notifications use Brevo's HTTPS API when `EMAIL_PROVIDER=brevo`; local development continues to use SMTP by default. Career resumes are attached to the email.
+
+This Free setup is for preview use only: the web service may sleep after inactivity, Free Postgres expires after 30 days, and uploaded resume files are on ephemeral storage. Back up any database data you need before the free database expires. The service can continue to collect records only while the database exists.
+
 ## Linux deployment
 
 System packages:
