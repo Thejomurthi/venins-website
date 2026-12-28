@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Industries | VENINS PVT LTD{% endblock %}
+{% block description %}See how VENINS PVT LTD applies software, data and AI expertise to the operational realities of finance, healthcare, commerce, manufacturing and growing businesses.{% endblock %}
+{% block content %}
+<section class="page-hero page-hero--video">
+  <video class="page-hero-video" autoplay muted loop playsinline preload="metadata" poster="{{ url_for('static', filename='img/editorial/team-collaboration.jpg') }}" aria-hidden="true" tabindex="-1">
+    <source src="{{ url_for('static', filename='video/industry-office-work.mp4') }}" type="video/mp4">
+  </video>
+  <div class="container"><p class="eyebrow eyebrow-light"><span></span> Industries</p><h1>Technology shaped by the way your industry works</h1><p>We account for the workflows, information needs and operating constraints behind every technology decision.</p></div>
+</section>
+<section class="section">
+  <div class="container industry-detail-list">
+    {% set industries = [
+    ('banking-finance','bi-bank','Banking & Finance','Strengthen reporting, data governance and dependable financial operations.','Risk and compliance reporting, document workflows and anomaly analysis.','service-data.jpg'),
+    ('healthcare','bi-heart-pulse','Healthcare','Connect clinical and operational information with privacy and access requirements in view.','Knowledge retrieval, administrative automation and operational analytics.','service-ai.jpg'),
+    ('retail','bi-bag','Retail & E-commerce','Bring commerce, inventory and customer insight into a more connected picture.','Demand forecasting, service automation and product performance analysis.','service-marketing.jpg'),
+    ('manufacturing','bi-buildings','Manufacturing','Make production, supply-chain and equipment information more useful to operations.','Condition monitoring, maintenance insights and production analytics.','team-collaboration.jpg'),
+    ('technology','bi-broadcast','IT & Technology','Support evolving products, platforms and engineering operations with scalable systems.','Product analytics, cloud operations and engineering workflow automation.','service-web.jpg'),
+    ('startups-smes','bi-rocket-takeoff','Startups & SMEs','Build a strong digital foundation that can adapt as the business and roadmap grow.','Operational reporting, customer support workflows and practical automation.','service-mobile.jpg')] %}
+    {% for slug, icon, title, desc, use, image in industries %}
+    <article id="{{ slug }}" class="industry-detail reveal"><img class="industry-detail-photo" src="{{ url_for('static', filename='img/editorial/' ~ image) }}" alt="" loading="lazy" decoding="async"><div><span class="icon-badge"><i class="bi {{ icon }}"></i></span><h2>{{ title }}</h2><p>{{ desc }}</p><p><strong>Illustrative opportunities:</strong> {{ use }}</p></div><a class="button button-outline" href="/contact?industry={{ slug }}">Discuss your priorities</a></article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

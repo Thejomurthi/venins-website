@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" fill="none">
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0ea5e9" stop-opacity=".05"/>
+      <stop offset=".45" stop-color="#06b6d4" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="wave-line" x1="140" y1="600" x2="1450" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0ea5e9" stop-opacity=".08"/>
+      <stop offset=".5" stop-color="#22d3ee" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity=".22"/>
+    </linearGradient>
+    <radialGradient id="blue-glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 410 -780 0 1120 290)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563eb" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft-glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <ellipse cx="1120" cy="290" rx="780" ry="410" fill="url(#blue-glow)"/>
+  <path d="M-40 555C210 470 350 470 525 505c175 35 267 44 438-42 170-86 342-160 681-84v210c-271-86-465-42-642 31-205 85-331 78-510 34-171-42-312-26-532 68z" fill="url(#wave)" filter="url(#soft-glow)"/>
+  <path d="M-40 565c244-91 397-104 579-62 180 41 288 74 478-22 187-95 357-143 647-87" stroke="url(#wave-line)" stroke-width="36" opacity=".24"/>
+  <path d="M-30 568c247-87 406-96 584-53 181 43 284 72 476-23 193-96 361-145 600-102" stroke="url(#wave-line)" stroke-width="3" opacity=".75"/>
+  <path d="M-20 608c231-80 393-77 568-36 185 44 302 64 490-29 182-90 366-131 586-91" stroke="#38bdf8" stroke-opacity=".3" stroke-width="2"/>
+  <path d="M-30 528c225-81 387-110 562-75 184 37 302 87 489-8 177-90 348-168 603-121" stroke="#2563eb" stroke-opacity=".36" stroke-width="2"/>
+  <g stroke="#60a5fa" stroke-opacity=".3" stroke-width="1.5">
+    <path d="m866 126 116 84 139-119 140 85 194-91"/>
+    <path d="m866 126 29 154 87-70 101 127 38-246 101 239 139-154 103 180"/>
+    <path d="m895 280 101 106 86-49 101 139 139-159 144 54"/>
+    <path d="m982 210 14 176 187-49 101 139 140-213"/>
+    <path d="m1121 91 61 246 178-61 126 55"/>
+    <path d="m1000 386 71 181 198-91 184 86 136-129"/>
+    <path d="m1199 476 70-180 112 151 100-89"/>
+  </g>
+  <g fill="#7dd3fc">
+    <circle cx="866" cy="126" r="4" fill-opacity=".72"/>
+    <circle cx="895" cy="280" r="3" fill-opacity=".55"/>
+    <circle cx="982" cy="210" r="4" fill-opacity=".72"/>
+    <circle cx="996" cy="386" r="3" fill-opacity=".6"/>
+    <circle cx="1071" cy="567" r="4" fill-opacity=".55"/>
+    <circle cx="1121" cy="91" r="5" fill-opacity=".7"/>
+    <circle cx="1182" cy="337" r="4" fill-opacity=".75"/>
+    <circle cx="1199" cy="476" r="3" fill-opacity=".6"/>
+    <circle cx="1269" cy="296" r="5" fill-opacity=".72"/>
+    <circle cx="1269" cy="657" r="3" fill-opacity=".55"/>
+    <circle cx="1372" cy="242" r="4" fill-opacity=".7"/>
+    <circle cx="1383" cy="477" r="3" fill-opacity=".62"/>
+    <circle cx="1448" cy="596" r="4" fill-opacity=".6"/>
+    <circle cx="1457" cy="359" r="4" fill-opacity=".72"/>
+    <circle cx="1544" cy="414" r="3" fill-opacity=".62"/>
+  </g>
+  <g fill="#22d3ee" opacity=".36">
+    <circle cx="88" cy="647" r="2"/><circle cx="144" cy="682" r="2"/>
+    <circle cx="214" cy="620" r="2"/><circle cx="278" cy="705" r="2"/>
+    <circle cx="350" cy="650" r="2"/><circle cx="416" cy="695" r="2"/>
+    <circle cx="480" cy="632" r="2"/><circle cx="545" cy="690" r="2"/>
+    <circle cx="608" cy="640" r="2"/><circle cx="673" cy="700" r="2"/>
+    <circle cx="735" cy="644" r="2"/><circle cx="800" cy="700" r="2"/>
+  </g>
+</svg>
